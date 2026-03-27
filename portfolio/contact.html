@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Varun Gupta Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Clash+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="noise-texture"></div>
+    <div class="grid-pattern"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">VG</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <!-- Top Section - Full Width -->
+            <div class="contact-header">
+                <div class="contact-label">CONTACT</div>
+                <div class="contact-heading-container">
+                    <div class="contact-heading-main">
+                        <h1 class="contact-heading">Let's build</h1>
+                        <h1 class="contact-heading outline">something.</h1>
+                    </div>
+                    <div class="contact-status">
+                        <div class="current-time" id="currentTime">00:00</div>
+                        <div class="location">Bangalore, India</div>
+                        <div class="availability">
+                            <div class="status-dot"></div>
+                            <span>Open to opportunities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="section-divider"></div>
+
+            <!-- Middle Section - Two Columns -->
+            <div class="container">
+                <div class="contact-content">
+                    <!-- Left Column -->
+                    <div class="contact-left">
+                        <div class="contact-label-small">SAY HELLO</div>
+                        <div class="email-row">
+                            <a href="mailto:varunguptaa004@gmail.com" class="email-link"
+                                id="emailLink">varunguptaa004@gmail.com</a>
+                        </div>
+                        <div class="social-text">or find me on</div>
+                        <div class="social-links-stacked">
+                            <a href="https://www.linkedin.com/in/varungupta004/" class="social-link-stacked"
+                                target="_blank">
+                                <span class="arrow">→</span> LinkedIn
+                            </a>
+                            <a href="https://github.com/varungupta04" class="social-link-stacked" target="_blank">
+                                <span class="arrow">→</span> GitHub
+                            </a>
+                            <a href="https://leetcode.com/u/varun_gupta_04/" class="social-link-stacked"
+                                target="_blank">
+                                <span class="arrow">→</span> LeetCode
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="contact-right">
+                        <div class="status-card">
+                            <div class="status-section">
+                                <div class="status-label">CURRENTLY</div>
+                                <div class="status-value">RPA Engineer @ WNS</div>
+                            </div>
+                            <div class="status-divider"></div>
+                            <div class="status-section">
+                                <div class="status-label">LOOKING FOR</div>
+                                <div class="status-value">ML · Fintech · Strategy · MBA</div>
+                            </div>
+                            <div class="status-divider"></div>
+                            <div class="status-section">
+                                <div class="status-label">BASED IN</div>
+                                <div class="status-value">Bangalore, India</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="work.html" class="footer-link">Work</a>
+                <a href="about.html" class="footer-link">About</a>
+                <a href="certifications.html" class="footer-link">Certifications</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+            <p class="footer-copyright"> 2024 Varun Gupta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-message">Copied to clipboard </span>
+    </div>
+</body>
+
+</html>

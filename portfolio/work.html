@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work - Varun Gupta Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Clash+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="noise-texture"></div>
+    <div class="grid-pattern"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">VG</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="work.html" class="nav-link active">Work</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="work-hero" id="work">
+            <div class="container">
+                <div class="work-header">
+                    <div class="work-label">WORK</div>
+                    <h1 class="work-heading">Selected Projects.</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="projects-list">
+                    <!-- Project 01 - Bookshelf -->
+                    <div class="project-row" data-project="01" data-image="images/work/bookshelf.png">
+                        <div class="project-row-header">
+                            <div class="project-left">
+                                <span class="project-index">01</span>
+                                <div>
+                                    <h3 class="project-name">Bookshelf</h3>
+                                    <div class="project-tags">
+                                        <span class="tag">React</span>
+                                        <span class="tag">Node.js</span>
+                                        <span class="tag">Supabase</span>
+                                        <span class="tag">AI</span>
+                                        <span class="tag">Full-Stack</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://readbookshelf.vercel.app/" target="_blank" class="project-link">Live
+                                    ↗</a>
+                                <a href="https://github.com/varungupta04/BookShelf" target="_blank"
+                                    class="project-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-expand">
+                            <img class="project-image" src="images/work/bookshelf.png" alt="Bookshelf Project Preview"
+                                onerror="console.error('Image failed:', this.src)"
+                                style="display: block; width: 100%; max-height: 400px; object-fit: cover; border-radius: 12px; margin-bottom: 24px;">
+                            <div class="expand-content">
+                                <div class="expand-description">
+                                    Built a full-stack AI-powered reading companion featuring book search, habit
+                                    tracking, social friends system, and AI recommendations via OpenRouter/Gemma.
+                                    Engineered JWT auth, Row Level Security, a custom book ranking algorithm, and a
+                                    multi-user friend request system.
+                                </div>
+                                <div class="expand-links">
+                                    <a href="https://readbookshelf.vercel.app/" target="_blank" class="expand-link">Live
+                                        ↗</a>
+                                    <a href="https://github.com/varungupta04/BookShelf" target="_blank"
+                                        class="expand-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 02 - ChessAI -->
+                    <div class="project-row" data-project="02" data-image="images/work/chessai.png">
+                        <div class="project-row-header">
+                            <div class="project-left">
+                                <span class="project-index">02</span>
+                                <div>
+                                    <h3 class="project-name">ChessAI</h3>
+                                    <div class="project-tags">
+                                        <span class="tag">Python</span>
+                                        <span class="tag">AI</span>
+                                        <span class="tag">Game Engine</span>
+                                        <span class="tag">Algorithm</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/varungupta04/ChessAI" target="_blank"
+                                    class="project-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-expand">
+                            <img class="project-image" src="images/work/chessai.png" alt="ChessAI Project Preview"
+                                onerror="console.error('Image failed:', this.src)"
+                                style="display: block; width: 100%; max-height: 400px; object-fit: cover; border-radius: 12px; margin-bottom: 24px;">
+                            <div class="expand-content">
+                                <div class="expand-description">
+                                    A fully functional chess engine built in Python with a custom graphical interface.
+                                    Compete against an AI opponent with full chess rule adherence including move
+                                    validation, game state tracking, and undo/reset functionality. Combines algorithmic
+                                    thinking, game logic design, and AI implementation within an interactive UI.
+                                </div>
+                                <div class="expand-links">
+                                    <a href="https://github.com/varungupta04/ChessAI" target="_blank"
+                                        class="expand-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 03 - InsureIQ -->
+                    <div class="project-row" data-project="03" data-image="images/work/insureiq.png">
+                        <div class="project-row-header">
+                            <div class="project-left">
+                                <span class="project-index">03</span>
+                                <div>
+                                    <h3 class="project-name">InsureIQ</h3>
+                                    <div class="project-tags">
+                                        <span class="tag">Python</span>
+                                        <span class="tag">AI</span>
+                                        <span class="tag">Automation</span>
+                                        <span class="tag">Insurance</span>
+                                        <span class="tag">NLP</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/varungupta04/InsureIQ" target="_blank"
+                                    class="project-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-expand">
+                            <img class="project-image" src="images/work/insureiq.png" alt="InsureIQ Project Preview"
+                                onerror="console.error('Image failed:', this.src)"
+                                style="display: block; width: 100%; max-height: 400px; object-fit: cover; border-radius: 12px; margin-bottom: 24px;">
+                            <div class="expand-content">
+                                <div class="expand-description">
+                                    Automates the insurance underwriting pipeline — an underwriter fills in or uploads a
+                                    proposal form and gets back a risk score, key drivers, compliance flags against
+                                    IRDAI guidelines, and a draft decision letter. Eliminates hours of manual review per
+                                    proposal.
+                                </div>
+                                <div class="expand-links">
+                                    <a href="https://github.com/varungupta04/InsureIQ" target="_blank"
+                                        class="expand-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 04 - End-to-End ML Template -->
+                    <div class="project-row" data-project="04" data-image="images/work/mltemplate.png">
+                        <div class="project-row-header">
+                            <div class="project-left">
+                                <span class="project-index">04</span>
+                                <div>
+                                    <h3 class="project-name">End-to-End ML Template</h3>
+                                    <div class="project-tags">
+                                        <span class="tag">Python</span>
+                                        <span class="tag">Flask</span>
+                                        <span class="tag">ML</span>
+                                        <span class="tag">MLOps</span>
+                                        <span class="tag">Jupyter</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/varungupta04/End-to-end-ML-project" target="_blank"
+                                    class="project-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-expand">
+                            <img class="project-image" src="images/work/mltemplate.png"
+                                alt="ML Template Project Preview" onerror="console.error('Image failed:', this.src)"
+                                style="display: block; width: 100%; max-height: 400px; object-fit: cover; border-radius: 12px; margin-bottom: 24px;">
+                            <div class="expand-content">
+                                <div class="expand-description">
+                                    Demonstrates how a real ML project is structured — from raw data exploration in
+                                    Jupyter all the way to a deployed Flask web application. Every layer is modular,
+                                    logged, and built to be extended. A reference for anyone learning how production ML
+                                    pipelines and processes actually work.
+                                </div>
+                                <div class="expand-links">
+                                    <a href="https://github.com/varungupta04/End-to-end-ML-project" target="_blank"
+                                        class="expand-link">GitHub ↗</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 05 - Data Engineering @ ITC -->
+                    <div class="project-row" data-project="05" data-image="">
+                        <div class="project-row-header">
+                            <div class="project-left">
+                                <span class="project-index">05</span>
+                                <div style="min-width: 0; flex: 1;">
+                                    <h3 class="project-name" style="white-space: nowrap;">Data Engineering @ ITC</h3>
+                                    <div class="project-tags"
+                                        style="display: flex; flex-direction: row; flex-wrap: wrap;">
+                                        <span class="tag">PySpark</span>
+                                        <span class="tag">Azure</span>
+                                        <span class="tag">Data Engineering</span>
+                                        <span class="tag">Automation</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-link internal">Internal Project</span>
+                            </div>
+                        </div>
+                        <div class="project-expand">
+                            <div class="expand-content">
+                                <div class="expand-description">
+                                    Automated two enterprise workflows at ITC — Post-Op Summary Dashboard creation and
+                                    Evaluation Report generation for Additional Inputs. Worked with Azure cloud systems
+                                    to build scalable data pipelines and analytics solutions that replaced manual
+                                    reporting processes.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Home</a>
+                <a href="work.html" class="footer-link">Work</a>
+                <a href="about.html" class="footer-link">About</a>
+                <a href="certifications.html" class="footer-link">Certifications</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+            <p class="footer-copyright">© 2024 Varun Gupta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
